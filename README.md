@@ -1,2 +1,2 @@
 # Playwright-101
-Play wright 101 Assignment
+Playwright101 Certification from TestMU AI formerly Lambda Test
